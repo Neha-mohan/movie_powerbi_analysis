@@ -1,0 +1,33 @@
+# Power BI temporary and cache files
+*.pbix.tmp
+*.tmp
+.pbi/
+**/.pbi/
+localSettings.json
+cache.abf
+
+# Power BI project backups
+*.pbix.bak
+~$*
+
+# Excel / Office temporary files
+~$*.xlsx
+~$*.xls
+~$*.docx
+~$*.pptx
+*.xlk
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE files
+.vscode/
+.idea/
+
+# Python (if you add notebooks or scripts later)
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
