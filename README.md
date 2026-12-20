@@ -75,7 +75,7 @@ Revenue and movie count by production company, and top actors and directors by n
 
 ```
 .
-|-- powerbi
+|-- powerbi          (pbix file)
 |-- README.md
 |-- dax_measures.md
 |-- .gitignore
